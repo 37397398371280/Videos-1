@@ -1,4 +1,4 @@
-name: Sync Hexabyte Sitemap
+name: Hexabyte Sitemap Sync
 
 on:
   workflow_dispatch:
@@ -27,8 +27,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Install AWS CLI
-        uses: aws-actions/setup-aws-cli@v1
+      - name: Check AWS CLI
+        run: aws --version
 
       - name: Build index.html from live bucket objects
         run: |
